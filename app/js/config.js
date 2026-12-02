@@ -6,6 +6,6 @@ window.APP_CONFIG = {
   COMPANY_NAME: 'Công ty CP Cơ khí Phổ Yên',
   EMAIL_DOMAIN: 'fomeco-mes.local', // tài khoản đăng nhập bằng tên → <ten>@fomeco-mes.local
   // Báo cáo tồn kho (Power BI → File → Embed report → Publish to web). Đổi báo cáo: chỉ sửa link ở đây.
-  POWERBI_INVENTORY_TITLE: 'Fomeco199_V21',
-  POWERBI_INVENTORY_URL: 'https://app.powerbi.com/view?r=eyJrIjoiZTliYmU3MTAtYTZjMS00NGExLTkzODAtNDMxMTg0MTUxYjEyIiwidCI6IjhjYmNlMTA1LTZlZTItNGNlYy1hNWIwLWFkYjgzNWY5ZWIxNyIsImMiOjEwfQ%3D%3D',
+  POWERBI_INVENTORY_TITLE: 'Dashboard quản trị tồn kho',
+  POWERBI_INVENTORY_URL: 'https://app.powerbi.com/view?r=eyJrIjoiNWZlZjhlZjAtOTViNy00NTdjLWJjN2UtMzE2MTM2Nzk1NTRmIiwidCI6IjhjYmNlMTA1LTZlZTItNGNlYy1hNWIwLWFkYjgzNWY5ZWIxNyIsImMiOjEwfQ%3D%3D',
 };
